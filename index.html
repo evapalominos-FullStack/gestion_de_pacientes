@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Pacientes</title>
+    <link rel="stylesheet" href="./asset/style.css">
+</head>
+<body>
+    <script src="./asset/pesos.js"></script>
+    <button onclick="registrarPacientes()">Comenzar Registro</button>
+<div id="resultado">
+    <h3>Registro de Pacientes</h3>
+    <table border="1" id="tablaPacientes">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Peso</th>
+                <th>Sexo</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla"></tbody>
+    </table>
+    <p><strong>Promedio de Peso: </strong><span id="promedioFinal"></span> kg</p>
+</div>
+</body>
+</html>
